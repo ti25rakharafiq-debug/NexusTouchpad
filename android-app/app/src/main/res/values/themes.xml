@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.NexusTouchpad" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">@color/nexus_accent</item>
+        <item name="colorOnPrimary">@color/nexus_on_accent</item>
+        <item name="colorPrimaryContainer">@color/nexus_accent_container</item>
+        <item name="colorOnPrimaryContainer">@color/nexus_text</item>
+        <item name="colorSecondary">@color/nexus_mint</item>
+        <item name="colorOnSecondary">@color/nexus_on_mint</item>
+        <item name="colorSecondaryContainer">@color/nexus_surface_high</item>
+        <item name="colorOnSecondaryContainer">@color/nexus_text</item>
+        <item name="colorTertiary">@color/nexus_mint</item>
+        <item name="colorOnTertiary">@color/nexus_on_mint</item>
+
+        <item name="android:colorBackground">@color/nexus_bg</item>
+        <item name="colorOnBackground">@color/nexus_text</item>
+        <item name="colorSurface">@color/nexus_bg</item>
+        <item name="colorOnSurface">@color/nexus_text</item>
+        <item name="colorSurfaceVariant">@color/nexus_surface</item>
+        <item name="colorOnSurfaceVariant">@color/nexus_text_muted</item>
+        <item name="colorSurfaceContainerLowest">@color/nexus_bg</item>
+        <item name="colorSurfaceContainerLow">@color/nexus_surface</item>
+        <item name="colorSurfaceContainer">@color/nexus_surface</item>
+        <item name="colorSurfaceContainerHigh">@color/nexus_surface_high</item>
+        <item name="colorSurfaceContainerHighest">@color/nexus_surface_high</item>
+        <item name="colorOutline">@color/nexus_outline</item>
+        <item name="colorError">@color/nexus_error</item>
+
+        <item name="android:windowBackground">@color/nexus_bg</item>
+        <item name="android:statusBarColor">@color/nexus_bg</item>
+        <item name="android:navigationBarColor">@color/nexus_bg</item>
+
+        <item name="materialCardViewStyle">@style/Widget.NexusTouchpad.Card</item>
+    </style>
+
+    <style name="Widget.NexusTouchpad.Card" parent="Widget.Material3.CardView.Filled">
+        <item name="cardBackgroundColor">@color/nexus_surface</item>
+        <item name="cardCornerRadius">20dp</item>
+        <item name="cardElevation">2dp</item>
+    </style>
+</resources>

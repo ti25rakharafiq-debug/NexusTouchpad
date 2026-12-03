@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="nexus_bg">#141316</color>
+    <color name="nexus_surface">#1E1D22</color>
+    <color name="nexus_surface_high">#29272F</color>
+    <color name="nexus_accent">#FF7A59</color>
+    <color name="nexus_accent_container">#4A2A22</color>
+    <color name="nexus_on_accent">#2A0E06</color>
+    <color name="nexus_mint">#2CEAA3</color>
+    <color name="nexus_on_mint">#00281A</color>
+    <color name="nexus_text">#F4F1EA</color>
+    <color name="nexus_text_muted">#A9A5A0</color>
+    <color name="nexus_outline">#3A3841</color>
+    <color name="nexus_error">#FF5C6C</color>
+</resources>

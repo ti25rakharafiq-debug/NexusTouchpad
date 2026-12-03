@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Body Touchpad -->
+    <path
+        android:fillColor="#25232B"
+        android:strokeColor="#FF7A59"
+        android:strokeWidth="2"
+        android:pathData="M40,31 H68 A8,8 0 0 1 76,39 V69 A8,8 0 0 1 68,77 H40 A8,8 0 0 1 32,69 V39 A8,8 0 0 1 40,31 Z" />
+
+    <!-- Garis Pemisah Tombol Klik Kiri & Kanan di Atas -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FF7A59"
+        android:strokeWidth="1.8"
+        android:pathData="M33,43 H75" />
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FF7A59"
+        android:strokeWidth="1.8"
+        android:pathData="M54,32 V43" />
+
+    <!-- Ripple Sentuhan -->
+    <path
+        android:fillColor="#33FF7A59"
+        android:strokeColor="#FF7A59"
+        android:strokeWidth="1.2"
+        android:pathData="M51,59m-9,0a9,9 0,1 1,18 0a9,9 0,1 1,-18 0" />
+
+    <!-- Pointer Kursor -->
+    <path
+        android:fillColor="#F4F1EA"
+        android:pathData="M51,56 L51,71 L55,67.5 L58,73.5 L60.5,72.2 L57.5,66.2 L62.5,66.2 Z" />
+
+    <!-- Indikator Status Aktif Mint -->
+    <path
+        android:fillColor="#2CEAA3"
+        android:pathData="M69,37m-2.2,0a2.2,2.2 0,1 1,4.4 0a2.2,2.2 0,1 1,-4.4 0" />
+</vector>
